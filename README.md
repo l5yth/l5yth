@@ -2,7 +2,7 @@
 
 I'm a systems and protocol engineer with two computer-science degrees and an engineer title. 14 years of open-source experience. Currently, **I'm available for hire.** Credentials and references available on request.
 
-I'm interested in decentralization, federation, encryption, and privacy. As a hobby, I build circuits on breadboards and sometimes solder or print them.
+I'm interested in decentralization, federation, encryption, privacy, off-grid, and offline-first. As a hobby, I build circuits on breadboards and sometimes solder or print them.
 
 [![Website](https://img.shields.io/badge/l5y.tech-FF7139?logo=firefox&logoColor=fff)](https://l5y.tech)
 [![Matrix](https://img.shields.io/badge/@afri:c--base.org-000?logo=matrix&logoColor=fff)](https://matrix.to/#/@afri:c-base.org)
