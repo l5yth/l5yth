@@ -12,10 +12,12 @@ This is a GitHub profile repository (`l5yth/l5yth`). Its sole purpose is to disp
 
 ## Editing the Profile
 
-The README uses standard GitHub Markdown with shields.io badge URLs. Badge format:
+The README is centered HTML with shields.io badge URLs. Badges sit inside `<p align="center">` blocks. Badge format:
 
 ```
-[![Label](https://img.shields.io/badge/<label>-<color>?logo=<logo-slug>&logoColor=<color>)](#)
+<a href="<link>"><img alt="<Label>" src="https://img.shields.io/badge/<label>-<color>?logo=<logo-slug>&logoColor=<color>"></a>
 ```
+
+Markdown inside a `<p align="center">` block renders as literal text.
 
 Logo slugs and color values follow the [Simple Icons](https://simpleicons.org/) naming convention used by shields.io.
