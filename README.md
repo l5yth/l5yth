@@ -13,3 +13,5 @@ I'm interested in decentralization, federation, encryption, privacy, off-grid, a
 [![Website](https://img.shields.io/badge/l5y.tech-FF7139?logo=firefox&logoColor=fff)](https://l5y.tech)
 [![Matrix](https://img.shields.io/badge/@afri:c--base.org-000?logo=matrix&logoColor=fff)](https://matrix.to/#/@afri:c-base.org)
 [![Signal](https://img.shields.io/badge/@blanck.79-3A76F0?logo=signal&logoColor=fff)](https://signal.me/#eu/hdCCT1LcP69C-Jh0jWE-gGZ0KdbmYh75Vdf9rW4Zyk52r_1fia9OnK9d9yor_GBC)
+
+[![Stats](./profile/stats.svg)](https://github.com/l5yth)
