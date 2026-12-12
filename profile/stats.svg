@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Afri Blanck&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 626, Total Commits  (last year) : 1083, Total PRs: 1057, Total Issues: 225, Contributed to (last year): 34</desc>
+        <desc id="descId">Total Stars Earned: 626, Total Commits  (last year) : 1089, Total PRs: 1061, Total Issues: 225, Contributed to (last year): 34</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 12.09765426311701;
+        stroke-dashoffset: 12.063340007513744;
       }
     }
   
